@@ -1,0 +1,21 @@
+.hero {
+  height: 80vh;
+  background: url('https://www.pinterest.com/pin/455496949832999186/') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+
+.hero .btn {
+  background-color: #c49b63;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+.hero .btn:hover {
+  background-color: #a67c4f;
+}
